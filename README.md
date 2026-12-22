@@ -1,2 +1,62 @@
-# leetcode
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+
+# LeetCode Solutions
+
+Welcome to my LeetCode repository! This repository contains my solutions to various LeetCode problems as I work towards improving my Data Structures and Algorithms (DSA) skills, logical thinking, and problem-solving abilities.
+
+## Objectives
+
+- Solve problems consistently.
+- Strengthen Data Structures and Algorithms fundamentals.
+- Improve logical and analytical thinking.
+- Explore efficient and optimized solutions.
+- Understand time and space complexity.
+- Prepare for technical interviews.
+
+## Topics Covered
+
+- Arrays and Strings
+- Hashing
+- Two Pointers
+- Sliding Window
+- Searching and Sorting
+- Linked Lists
+- Stacks and Queues
+- Trees and Binary Search Trees
+- Graphs
+- Recursion and Backtracking
+- Greedy Algorithms
+- Dynamic Programming
+
+## Programming Languages
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+## Repository Structure
+
+Each problem is organized into its respective directory, containing the solution and, where available, the problem description.
+
+## Automatic Synchronization
+
+This repository is automatically updated with my accepted LeetCode solutions using LeetHub v2.
+
+## Platforms & Tools
+
+![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## Author
+
+**Gunda Satyavardan**
+
+Computer Science Engineering | Artificial Intelligence & Data Engineering
+
+Passionate about software development, problem-solving, and continuous learning.
+
+---
+
+> Consistency over perfection. One problem at a time.
+
