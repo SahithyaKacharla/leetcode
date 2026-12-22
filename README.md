@@ -50,9 +50,9 @@ This repository is automatically updated with my accepted LeetCode solutions usi
 
 ## Author
 
-**Gunda Satyavardan**
+**Sahithya Kacharla**
 
-Computer Science Engineering | Artificial Intelligence & Data Engineering
+Computer Science Engineering | Artificial Intelligence & Machine Learning
 
 Passionate about software development, problem-solving, and continuous learning.
 
