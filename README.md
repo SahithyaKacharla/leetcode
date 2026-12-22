@@ -60,3 +60,15 @@ Passionate about software development, problem-solving, and continuous learning.
 
 > Consistency over perfection. One problem at a time.
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/SahithyaKacharla/leetcode/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/SahithyaKacharla/leetcode/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
